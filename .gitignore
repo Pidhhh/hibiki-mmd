@@ -1,0 +1,18 @@
+# Rust build outputs
+/target/
+**/target/
+
+# Local third-party MMD binaries & copyrighted assets (never push to GitHub)
+/reference/
+
+# Local private agent configuration
+/AGENT.md
+
+# Temporary scratch files, logs, and ad-hoc renders
+/tmp/
+/renders/
+*.log
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db

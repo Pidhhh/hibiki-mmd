@@ -1,0 +1,13 @@
+[package]
+name = "miku-core"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Core MikuMikuDance formats, audio sync, timeline, rigging, and headless software renderer"
+
+[dependencies]
+anyhow.workspace = true
+encoding_rs.workspace = true
+glam.workspace = true
+image.workspace = true
+serde.workspace = true

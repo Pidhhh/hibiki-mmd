@@ -1,0 +1,16 @@
+[package]
+name = "miku-cli"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "MikuRust CLI and built-in MCP server executable"
+
+[[bin]]
+name = "miku-rust"
+path = "src/main.rs"
+
+[dependencies]
+anyhow.workspace = true
+miku-core.workspace = true
+miku-mcp.workspace = true
+serde_json.workspace = true
